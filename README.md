@@ -1,3 +1,3 @@
 # visual-tests
 
-test
+test2
