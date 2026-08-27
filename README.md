@@ -1,1 +1,2 @@
 # visual-tests
+2
